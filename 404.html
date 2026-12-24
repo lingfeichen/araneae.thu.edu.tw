@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Invalidate URL 網址無效</title>
+<script>
+  // GitHub Pages serves this page at any wrong address, so work out the site's base folder.
+  var seg = location.pathname.split('/')[1];
+  var base = (/\.github\.io$/.test(location.hostname) && seg && !/\.html$/.test(seg) && seg !== 'zh' && seg !== 'en') ? '/' + seg + '/' : '/';
+  document.write('<base href="' + base + '" />');
+</script>
+</head>
+<body id="en_body">
+<div id="page" style="max-width:600px;margin: 40px auto">
+<div lang="en-US">
+<h1>Invalidated URL</h1>
+<p>You might try to visit the website of Behavioral Ecology Lab, however, the URL is invalidated.
+Please go back to the previous web page, or go to the following pages:</p>
+<ul>
+<li><a href="en/index.html">English homepage of Behavioral Ecology Lab</a></li>
+<li><a href="en/sitemap.html">Website map of Behavioral Ecology Lab</a></li>
+</ul>
+</div>
+<div lang="zh-Hant">
+<h1>網址無效</h1>
+<p>也許您正嘗試覽瀏行為生態實驗室網站，但目前您所輸入的網址無效。請回到上一頁，或到以下網頁：</p>
+<ul>
+<li><a href="zh/index.html">行為生態實驗室中文首頁</a></li>
+<li><a href="zh/sitemap.html">行為生態實驗室中文網站地圖</a></li>
+</ul>
+</div>
+</div>
+</body>
+</html>
