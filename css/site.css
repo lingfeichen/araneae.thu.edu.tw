@@ -1,0 +1,9 @@
+/* Small additions for modern browsers and phones (the original look stays in screen.css) */
+#content img, #content iframe { max-width: 100%; height: auto; }
+#content iframe { height: 400px; }
+#input_text::placeholder { color: #666; }
+@media (max-width: 760px) {
+  #page, #page1, #page2, #header, #content, #footer, #topline { width: auto !important; max-width: 100%; box-sizing: border-box; }
+  #topline { position: static !important; }
+  #page { margin-top: 0 !important; }
+}

@@ -1,0 +1,154 @@
+/* all layout */
+body {
+font-size: 1em;
+font-family: monospace;
+line-height: 1.5;
+color: #000;
+margin: 0;
+padding: 0;
+background: #fff;
+}
+
+a, a:link {color: #000; text-decoration: underline;}
+a:visited {color: #000;}
+a:hover {color: #000; text-decoration: underline;}
+
+/* layout setting */
+#page {
+}
+#page1 {
+}
+
+#page2 {
+width: auto;
+padding: 5px;
+margin: auto;
+background: #fff;
+border: none;
+position: relative; /* fix IE6 bug */
+}
+
+/* header */
+
+#header {
+margin: 0;
+padding: 0;
+background: none;
+border-bottom: 2pt solid #000;
+color: #000;
+}
+#header h1 {
+padding: 0;
+margin: 0;
+font-size: 1.44em;
+font-weight: normal;
+color: #000;
+}
+#header h1 strong{
+font-size: 1.2em;
+color: #000;
+}
+
+
+
+#topline {
+position: relative;
+}
+
+
+/* horizontal links */
+#h_link {
+display: block;
+}
+
+/* content */
+#content {
+padding: 0;
+margin: 0;
+}
+
+#content img {
+display: none;
+}
+
+#content h2{
+font-size: 1.44em;
+border-bottom: none;
+border-left: none;
+padding: 0;
+margin: 3em 0 1.5em 0;
+clear: both;
+color: #000;
+}
+#content h3{
+font-size: 1.2em;
+margin: 3em 0 1.5em 0;
+border: none;
+color: #000;
+}
+#content h4{
+font-size: 1em;
+margin: 3em 0 1.5em 0;
+color: #000;
+}
+#content h5{
+font-size: 0.8333em;
+margin: 3em 0 1.5em 0;
+color: #000;
+}
+#content h6{
+font-size: 0.8333em;
+margin: 3em 0 1.5em 0;
+color: #000;
+}
+#content ul, #content ol, #content p, #content dl {
+margin: 1em 0;
+}
+
+#content li{
+margin-top: 0.5em;
+}
+#content dt {
+margin-top: 0.5em;
+}
+#content dd {
+margin-top: 0.5em;
+}
+#content img.people_img {
+display: none;
+}
+#content p {
+margin-top: 1em;
+margin-bottom: 1em;
+}
+/* people_list_div_all */
+dl.people_list_div_all dt.person_name {
+clear: both;
+}
+dl.people_list_div_all dd img {
+display: none;
+}
+dl.people_list_div_all dd.person_title, dl.people_list_div_all dd.person_project{
+}
+/* rfloat_column */
+#rfloat_column {
+display: none;
+}
+
+
+/* publications */
+#publications_list span.journal {font-style: italic;}
+
+p#datetime {
+display: block;
+}
+
+.blankbar {
+height: 1px; clear: both; font-size: xx-small; color: #fff; text-indent: -99999px; margin: 0; padding: 0; line-height: 0;
+}
+
+/* footer */
+#footer {
+border-top: 2px solid #000;
+display: block;
+}

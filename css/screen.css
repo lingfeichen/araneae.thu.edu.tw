@@ -1,0 +1,437 @@
+/* all layout */
+body {
+font-size: 100%;
+font-family: "Dejavu Sans", Verdana, Helvetica, Arial, "Lihei Pro", "Droid Sans Fallback", "Microsoft JhengHei", "WenQuanYi Micro Hei", sans-serif;
+/*font-family: Helvetica, Arial, "Hiragino Kaku Gothic Pro", STHeiti, "Microsoft JhengHei", "Lihei Pro", sans-serif;
+font-family: Times, "Times New Roman", Constantia, "Palatino Linotype", Palatino, "URW Palladio L", "Book Antiqua", "Bookman Old Style", "URW Bookman L", Georgia, PMingLiU, "新細明體", "LiSong Pro", "Apple LiSung", "AR PL New Sung", serif;*/
+color: #000;
+margin: 0;
+padding: 0;
+background: url(body_bg1.gif) center top repeat scroll #fff;
+}
+
+body#zh_body {
+	line-height: 1.6;
+	font-size: 92%;
+}
+body#en_body {
+	line-height: 1.5;
+	font-size: small;
+}
+
+a, a:link {color: #00e; text-decoration: underline;}
+a:visited {color: #551a8b;}
+a:hover {color: #351; text-decoration: underline;}
+
+code {
+font-family: Monaco, "Andale Mono", "DejaVu Sans Mono", "TeX Gyre Cursor", Courier, "Courier New", Monospace;
+}
+
+/* layout setting */
+#page {
+}
+#page1 {
+}
+
+#page2 {
+width: 680px;
+padding: 0;
+margin: 9em auto 30px auto;
+background: #fff;
+border-top: 1px solid #444;
+border-left: 1px solid #444;
+border-bottom: 1px solid #444;
+border-right: 1px solid #444;
+position: relative; /* fix IE6 bug */
+}
+
+/* header */
+
+#header {
+margin: 0;
+padding: 0;
+background: url(header_bg.gif) right top no-repeat #6d9e56 scroll;
+letter-spacing: 0px;
+position: relative;
+}
+#header h1 {
+margin: 0;
+padding:3em 0 3em 30px;
+font-size: 1em;
+font-weight: normal;
+color: #fff;
+line-height: 1.25;
+}
+#header h1 strong{
+font-size: 2em;
+}
+body#zh_body #header h1 {
+font-style: normal;
+}
+body#en_body #header h1 {
+font-style: normal;
+}
+
+#header strong.accesskey {text-decoration: underline; color: #930; font-weight: bold;}
+
+#topline {
+margin: 0;
+padding: 5px 30px;
+text-transform: capitalize;
+text-align: left;
+position: absolute;
+top: -9em;
+left: 0px;
+line-height: 2;
+color: #333;
+/*font-size: 0.8333em;*/
+background: url(body_bg.gif) center center repeat #eee;
+width: 620px;
+border-left: 1px solid #888;
+border-right: 1px solid #888;
+border-bottom: 1px solid #888;
+}
+
+#topline div {
+margin: 0;
+padding: 0 1em 0 0;
+display: inline;
+}
+
+
+#topline h2, #topline h3, #topline ul, #topline li, #topline p, #topline form, #topline input {
+display: inline;
+padding: 0;
+margin: 0 0px 0 0;
+font-size: 12px;
+}
+
+/*
+#topline input#input_text{
+display: inline;
+border: 1px solid gray;
+padding: 2px 2px;
+background: #fff;
+font-family: "Helvetica Neue", Helvetica, Arial, "Bitstream Vera Sans",  "Lihei Pro", "Microsoft JhengHei", sans-serif;
+font-size: 1em;
+}	
+#topline input#input_submit, #topline a, #topline strong{
+display: inline;
+cursor:pointer;
+color:#090;
+border:1px #333 outset;
+padding: 1px 2px;
+background:#fff;
+text-decoration: none;
+font-size: 1em;
+letter-spacing: 0px;
+font-family: "Helvetica Neue", Helvetica, Arial, "Bitstream Vera Sans",  "Lihei Pro", "Microsoft JhengHei", sans-serif;
+}	
+
+#topline input#input_submit:hover, #topline a:hover, #topline strong{
+background: #aaa;
+color: #000;
+border: 1px inset #333;
+}
+*/
+
+#topline a:link, #topline a:visited {
+color: #00e;
+}
+#topline a:hover, #topline strong {
+color: #351;
+}
+
+/* horizontal links */
+#h_link {
+width: 100%; /*leave this value as is in most cases*/
+overflow: hidden;
+margin: 0;
+padding: 0px;
+line-height: 1;
+border-top: 1px solid #444;
+border-bottom: 1px solid #444;
+color: #fff;
+background: url(links_1_bg.gif) center bottom repeat-x;
+}
+#h_link h2{
+padding: 7px 5px 7px 30px;
+font-size: 1em;
+display: block;
+float: left;
+margin: 0 0px 0 0;
+text-transform: capitalize;
+color: #eee;
+}
+
+#h_link ul{
+margin: 0;
+padding: 0;
+font-size: 1em;
+list-style-type: none;
+text-transform: capitalize;
+}
+#h_link li {
+margin: 0 0px 0 0;
+padding: 0 0 0 0px;
+display: inline;
+text-transform: capitalize;
+}
+#h_link li a, #h_link li a:link, #h_link li a:visited {
+color: #fff;
+float: left;
+display: block;
+padding: 7px 5px;
+border-left: 1px solid #aaa;
+}
+#h_link li strong {
+text-decoration: none;
+font-weight: bold;
+color: #fd0;
+}
+#h_link li a:hover {
+text-decoration: underline;
+color: #fd0;
+background: url(links_1_bg_hover.gif) center top repeat-x;
+}
+
+
+/* content */
+#content {
+padding: 20px 30px;
+margin: 0;
+background: #fff;
+
+}
+
+#content img {
+padding: 1px;
+border-top: 1px solid #ddd;
+border-right: 1px solid #aaa;
+border-bottom: 1px solid #aaa;
+border-left: 1px solid #ddd;
+position: relative;
+}
+
+#content h2{
+font-size: 1.6em;
+border-bottom: 2px solid #631;
+margin: 3em 0 1.5em 0;
+padding: 5px 0;
+clear: both;
+text-transform: capitalize;
+line-height: 1.2;
+color: #631;
+position: relative;
+font-family: "Lucida Bright", "Lucida Console", "Century Schoolbook", "Century Schoolbook L", Georgia, "DejaVu Serif", PMingLiU, "新細明體", "LiSong Pro", "Apple LiSung", "AR PL New Sung", serif;
+}
+#content h3{
+font-size: 1.4em;
+margin: 3em 0px 1.5em 0px;
+color: #351;
+position: relative;
+border-bottom: 1px solid #ccc;
+font-family: "Lucida Bright", "Lucida Console", "Century Schoolbook", "Century Schoolbook L", Georgia, "DejaVu Serif", PMingLiU, "新細明體", "LiSong Pro", "Apple LiSung", "AR PL New Sung", serif;
+}
+#content h4{
+font-size: 1em;
+margin: 3em 0px 1.5em 0px;
+color: #351;
+font-family: "Lucida Bright", "Lucida Console", "Century Schoolbook", "Century Schoolbook L", Georgia, "DejaVu Serif", PMingLiU, "新細明體", "LiSong Pro", "Apple LiSung", "AR PL New Sung", serif;
+}
+#content h5{
+font-size: 0.8333em;
+margin: 3em 0px 1.5em 0px;
+color: #351;
+}
+#content h6{
+font-size: 0.8333em;
+margin: 3em 0px 1.5em 0px;
+color: #351;
+}
+#content ul, #content ol, #content p, #content dl {
+margin-top: 1.5em;
+margin-bottom: 1.5em;
+}
+
+#content li{
+margin-top: 0.75em;
+}
+#content dt {
+margin-top: 0.75em;
+}
+#content dd {
+margin-top: 0.75em;
+}
+#content img.people_img {
+float: right;
+width: 200px;
+margin-left: 1em;
+margin-bottom: 1em;
+z-index: 10;
+padding: 15px 15px 60px 15px; 
+background: url(body_bg.gif) center center repeat #eee;
+}
+#content p {
+}
+#content #linktoall {
+	font-size: 1em;
+	font-weight: bold;
+}
+#content div#toc {
+font-size: 0.8333em;
+margin: 0 300px -30px 0;
+padding: 10px 20px;
+border: 1px solid #aaa;
+position: relative;
+}
+#content div#toc h2 {
+font-size: 1.2em;
+margin: 0 0 1em 0;
+padding: 0.2em;
+border-bottom: 1px solid #631;
+}
+#content div#toc ul {
+margin-top: 0;
+margin-bottom: 0;
+}
+#content div#toc li {
+margin-top: 0;
+margin-bottom: 0;
+font-weight: bold;
+clear: both;
+}
+#content div#toc li ul {
+margin-left: 0;
+padding-left: 0;
+}
+#content div#toc li ul li {
+float: left;
+margin: 0 1em 0 0;
+display: block;
+padding: 0;
+font-weight: normal;
+clear: none;
+list-style-type: none;
+}
+/*
+*/
+#content div#toc a, #content div#toc a:link, #content div#toc a:visited { color: #00e;}
+#content div#toc a:hover {color: #351;}
+
+/* people_list_div_all */
+dl.people_list_div_all dt.person_name {
+clear: both;
+}
+dl.people_list_div_all dd img {
+float: left;
+width: 80px;
+margin: 0px 1em 1em 0;
+}
+dl.people_list_div_all dd.person_title, dl.people_list_div_all dd.person_project{
+}
+
+/* rfloat_column */
+/*
+#rfloat_column {
+line-height: 1.25;
+font-size: 0.8333em;
+}
+#rfloat_column h2 {
+font-size: 1.2em;
+}
+#rfloat_column h3 {
+font-size: 1em;
+margin: 0;
+margin-left: 0;
+margin-right: 0;
+}
+#rfloat_column ul, #rfloat_column ol{
+margin: 2em 0px;
+padding: 0;
+list-style: none;
+}
+#rfloat_column li {
+}
+#rfloat_column dl {
+margin: 2em 0px;
+}
+#rfloat_column dl dt {
+}
+#rfloat_column dl dd{
+margin-left: 1em;
+}
+#rfloat_column dt strong, #rfloat_column li strong {
+font-weight: normal;
+display: block;
+background: #351;
+text-align: center;
+color: #fd0;
+}
+#rfloat_column div.float_left_3 {
+width: 31%;
+float: left;
+margin-right: 5px;
+padding-left: 5px;
+border-left: 1px solid #444;
+}
+#rfloat_column div.float_left_2 {
+width: 48%;
+float: left;
+margin-right: 5px;
+border-left: 1px solid #444;
+padding-left: 5px;
+}
+*/
+/* lfloat_column */
+#lfloat_column {
+}
+
+
+/* publications */
+.publications_list span.journal {font-style: italic;}
+
+p#datetime {
+clear:both;
+font-size: 0.8333em;
+font-weight:normal;
+color: #666;
+margin: 2em 0 1em 0;
+}
+
+.blankbar {
+height: 1px;
+width: 1px;
+clear: both;
+font-size: xx-small;
+color: #fff;
+text-indent: -99999px;
+margin: 0;
+padding: 0;
+line-height: 0.1;
+overflow: hidden;
+}
+
+/* footer */
+#footer {
+margin: 0;
+padding: 8px 30px;
+clear: both;
+font-size: 0.8333em;
+color:#eee;
+text-align: left;
+background: url(footer_bg.gif) repeat #f8f8fd;
+line-height: 1;
+border-top: 1px solid #444;
+	/*font-family: "Century Gothic", "URW Gothic L", "TeX Gyre Adventor", "DejaVu Sans", "Bitstream Vera Sans", Verdana, Helvetica, Arial, "Hiragino Kaku Gothic Pro", STHeiti, "Microsoft JhengHei", "Lihei Pro", "AR PL UMing TW", "AR PL New Sung", sans-serif;*/
+}
+#footer h2 {
+height: 1px; clear: both; font-size: xx-small; color: #fff; text-indent: -99999px; margin: 0; padding: 0; line-height: 0;
+}
+
+#footer p {
+margin: 0.5em 0;
+}
+#footer a, #footer a:link, #footer a:visited, #footer a:hover {
+color: #fff;
+}

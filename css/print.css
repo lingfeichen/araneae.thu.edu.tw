@@ -1,0 +1,172 @@
+/* all layout */
+body {
+font-size: 11pt;
+font-family: Palatino, "Palatino Linotype", "URW Palladio L", "Bookman Old Style", "Book Antiqua", "URW Bookman L", Georgia, "LiSong Pro", "Apple LiSung", PMingLiU, "新細明體", serif;
+line-height: 1.5;
+color: #000;
+margin: 0;
+padding: 0;
+background: #fff;
+}
+
+a, a:link {color: #000; text-decoration: underline;}
+a:visited {color: #000;}
+a:hover {color: #000; text-decoration: underline;}
+
+/* layout setting */
+#page {
+}
+#page1 {
+}
+
+#page2 {
+width: auto;
+padding: 0;
+margin: auto;
+background: #fff;
+border: none;
+position: relative; /* fix IE6 bug */
+}
+
+/* header */
+
+#header {
+margin: 0;
+padding: 0;
+background: none;
+border-bottom: 1pt solid #000;
+color: #000;
+}
+#header h1 {
+padding: 0;
+margin: 0;
+font-size: 0.8333em;
+font-weight: normal;
+color: #000;
+}
+#header h1 strong{
+font-size: 1.2em;
+color: #000;
+}
+
+
+
+#topline {
+display:none;
+}
+
+
+/* horizontal links */
+#h_link {
+display: none;
+}
+
+/* content */
+#content {
+padding: 0;
+margin: 0;
+}
+
+#content img {
+padding: 2pt;
+background: #fff;
+border: 1pt solid #000;
+position: relative;
+}
+
+#content h2{
+font-family: Palatino, "Palatino Linotype", "URW Palladio L", "Bookman Old Style", "Book Antiqua", "URW Bookman L", Georgia, "LiSong Pro", "Apple LiSung", PMingLiU, "新細明體", serif;
+font-size: 1.44em;
+border-bottom: 2pt solid #000;
+border-left: none;
+padding: 0;
+margin: 1em 0 1em 0;
+clear: both;
+color: #000;
+}
+#content h3{
+font-family: Palatino, "Palatino Linotype", "URW Palladio L", "Bookman Old Style", "Book Antiqua", "URW Bookman L", Georgia, "LiSong Pro", "Apple LiSung", PMingLiU, "新細明體", serif;
+font-size: 1.2em;
+margin: 1em 0 1em 0;
+border-bottom: 1pt solid #000;
+color: #000;
+}
+#content h4{
+font-family: Palatino, "Palatino Linotype", "URW Palladio L", "Bookman Old Style", "Book Antiqua", "URW Bookman L", Georgia, "LiSong Pro", "Apple LiSung", PMingLiU, "新細明體", serif;
+font-size: 1em;
+margin: 1em 0 1em 0;
+color: #000;
+}
+#content h5{
+font-family: Palatino, "Palatino Linotype", "URW Palladio L", "Bookman Old Style", "Book Antiqua", "URW Bookman L", Georgia, "LiSong Pro", "Apple LiSung", PMingLiU, "新細明體", serif;
+font-size: 0.8333em;
+margin: 1em 0 1em 0;
+color: #000;
+}
+#content h6{
+font-family: Palatino, "Palatino Linotype", "URW Palladio L", "Bookman Old Style", "Book Antiqua", "URW Bookman L", Georgia, "LiSong Pro", "Apple LiSung", PMingLiU, "新細明體", serif;
+font-size: 0.8333em;
+margin: 1em 0 1em 0;
+color: #000;
+}
+#content ul, #content ol, #content p, #content dl {
+margin: 1em 0;
+}
+
+#content li{
+margin-top: 0.5em;
+}
+#content dt {
+margin-top: 0.5em;
+}
+#content dd {
+margin-top: 0.5em;
+}
+#content img.people_img {
+float: right;
+width: 100pt;
+margin-left: 1em;
+margin-bottom: 1em;
+}
+#content p {
+margin-top: 1em;
+margin-bottom: 1em;
+}
+#content #linktoall {
+display: none;
+}
+#content div#toc {
+display: none;
+}
+/* people_list_div_all */
+dl.people_list_div_all dt.person_name {
+clear: both;
+}
+dl.people_list_div_all dd img {
+float: left;
+width: 50pt;
+margin: 0px 1em 1em 0;
+}
+dl.people_list_div_all dd.person_title, dl.people_list_div_all dd.person_project{
+}
+/* rfloat_column */
+#rfloat_column {
+display: none;
+}
+
+
+/* publications */
+#publications_list span.journal {font-style: italic;}
+
+p#datetime {
+display: none;
+}
+
+.blankbar {
+height: 1px; clear: both; font-size: xx-small; color: #fff; text-indent: -99999px; margin: 0; padding: 0; line-height: 0;
+}
+
+/* footer */
+#footer {
+display: none;
+}
