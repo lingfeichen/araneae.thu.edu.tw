@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="author" content="「行為生態實驗室」與廖鎮磐" />
+<meta name="description" content="行為生態實驗室的新聞、主持人、成員、計畫及出版品之相關資訊" />
+<meta name="keywords" content="蜘蛛" />
+<link rel="alternate" hreflang="en" href="../en/publications.html" />
+<link rel="stylesheet" type="text/css" href="../css/screen.css" media="screen" />
+<link rel="stylesheet" type="text/css" href="../css/print.css" media="print" />
+<link rel="stylesheet" type="text/css" href="../css/site.css" />
+<link rel="icon" href="../img/favicon.ico" type="image/x-icon" />
+<title>出版論文 | 行為生態實驗室，東海大學生命科學系</title>
+<script src="../js/site.js" defer></script>
+</head>
+<body id="zh_body">
+
+<div id="page"><div id="page1"><div id="page2">
+
+<div id="header">
+<h1>
+<strong>行為生態實驗室</strong><br />東海大學生命科學系
+</h1>
+
+<div id="topline">
+<h2>功能性連結： </h2>
+<br />
+
+<div id="skip_header"><p><a href="#content" accesskey="h">略過頁首與導覽 [<strong class="accesskey">H</strong>]</a></p></div>
+
+<div id="map">
+<p>
+<a href="sitemap.html" accesskey="m">網站地圖  [<strong class="accesskey">M</strong>]</a>
+</p>
+</div>
+
+<div id="lang">
+<h3>Select Language: </h3>
+<ul>
+<li><a href="../en/publications.html" accesskey="l" hreflang="en">English [<strong class="accesskey">L</strong>]</a></li>
+<li><strong>正體中文</strong></li>
+</ul>
+</div>
+
+<br />
+
+<div id="search">
+<form action="https://www.google.com/search" method="get" class="site-search">
+<p><label for="input_text" accesskey="s">站內搜尋 [<strong class="accesskey">s</strong>]</label>&nbsp;</p>
+<p><input type="text" id="input_text" name="q" size="15" placeholder="輸入搜尋之字串" />&nbsp;</p>
+<p><input type="submit" id="input_submit" value="Google" accesskey="g" /></p>
+</form>
+</div>
+
+</div>
+
+<div id="h_link">
+<h2>導覽列 </h2>
+<ul>
+<li><a href="index.html">首頁</a></li>
+<li><a href="contact.html">聯絡方式</a></li>
+<li><a href="prof.html">主持人</a></li>
+<li><a href="people.html">成員</a></li>
+<li><a href="projects.html">研究計畫</a></li>
+<li><a href="publications.html"><strong>出版論文</strong></a></li>
+<li><a href="links.html">連結</a></li>
+</ul>
+</div>
+
+</div><!-- end of header -->
+<div id="content">
+
+<div id="toc"><h2>目錄</h2><ul><li><a href="#tocid_1">論文</a><ul><li><a href="#tocid_2">於 2026 發表</a></li><li><a href="#tocid_3">於 2025 發表</a></li><li><a href="#tocid_4">於 2024 發表</a></li><li><a href="#tocid_5">於 2023 發表</a></li><li><a href="#tocid_6">於 2022 發表</a></li><li><a href="#tocid_7">於 2021 發表</a></li><li><a href="#tocid_8">於 2020 發表</a></li><li><a href="#tocid_9">於 2019 發表</a></li><li><a href="#tocid_10">於 2018 發表</a></li><li><a href="#tocid_11">於 2017 發表</a></li><li><a href="#tocid_12">於 2016 發表</a></li><li><a href="#tocid_13">於 2015 發表</a></li><li><a href="#tocid_14">於 2014 發表</a></li><li><a href="#tocid_15">於 2013 發表</a></li><li><a href="#tocid_16">於 2012 發表</a></li><li><a href="#tocid_17">於 2011 發表</a></li><li><a href="#tocid_18">於 2010 發表</a></li><li><a href="#tocid_19">於 2009 發表</a></li><li><a href="#tocid_20">於 2008 發表</a></li><li><a href="#tocid_21">於 2007 發表</a></li><li><a href="#tocid_22">於 2006 發表</a></li><li><a href="#tocid_23">於 2005 發表</a></li><li><a href="#tocid_24">於 2004 發表</a></li><li><a href="#tocid_25">於 2003 發表</a></li><li><a href="#tocid_26">於 2002 發表</a></li><li><a href="#tocid_27">於 2001 發表</a></li><li><a href="#tocid_28">於 2000 發表</a></li><li><a href="#tocid_29">於 1999 發表</a></li><li><a href="#tocid_30">於 1998 發表</a></li><li><a href="#tocid_31">於 1996 發表</a></li></ul></li></ul><p class="blankbar">&nbsp;</p></div>
+<h2 id="tocid_1">論文</h2>
+<h3 id="tocid_2">於 2026 發表</h3>
+<dl class="publications_list">
+<dt><a href="https://doi.org/10.1038/s41598-026-51559-y"><span class="author">Audira, Gilbert; Huang, Chung-Hsin; Yousaf, Mahmood; Tso, I-Min; Lin, Chung-Ping; Hsiao, Chung-Der</span> (<span class="year">2026</span>)</a></dt>
+<dd><span class="title">Quantitative measurement of stag beetle behaviors in low light and complex background conditions using DAMM (detect any mouse model)</span></dd>
+<dd><span class="journal">Scientific Reports</span> <span class="vol">16: 22475</span></dd>
+</dl>
+<h3 id="tocid_3">於 2025 發表</h3>
+<dl class="publications_list">
+<dt><a href="https://doi.org/10.2476/asjaa.74.115"><span class="author">Yamasaki, Takeshi; Yamaguchi, Marika; Phung, Luong Thi Hong; Cheng, Ren-Chung; Tso, I-Min</span> (<span class="year">2025</span>)</a></dt>
+<dd><span class="title">A new species of the genus <em>Rhene</em> Thorell 1869 (Araneae: Salticidae) in Hengchun Peninsula, Taiwan</span></dd>
+<dd><span class="journal">Acta Arachnologica</span> <span class="vol">74: 115&ndash;121</span></dd>
+<dt><a href="https://doi.org/10.1111/1365-2656.70102"><span class="author">Yip, Ho-Yin; Blamires, Sean J.; Liao, Chen-Pan; Tso, I-Min</span> (<span class="year">2025</span>)</a></dt>
+<dd><span class="title">Prey bioluminescence-mediated visual luring in a sit and wait predator</span></dd>
+<dd><span class="journal">Journal of Animal Ecology</span> <span class="vol">94: 2025&ndash;2034</span></dd>
+<dt><a href="https://doi.org/10.1038/s41598-025-01360-0"><span class="author">Li, Y.; Yen, Yi-Chun; Hsu, Yuan-Hao; Tso, I-Min</span> (<span class="year">2025</span>)</a></dt>
+<dd><span class="title">Spider predatory aggressiveness exhibits diverse personality and plasticity associations and complex neurophysiological mechanisms</span></dd>
+<dd><span class="journal">Scientific Reports</span> <span class="vol">15: 22395</span></dd>
+</dl>
+<h3 id="tocid_4">於 2024 發表</h3>
+<dl class="publications_list">
+<dt><a href="https://doi.org/10.1038/s41598-024-61723-x"><span class="author">Tsiareshyna, Maryia; Wang, Te-Hsin; Lin, Ying-Sheng; Piorkowski, Dakota; Huang, Sammi Yen-Ting; Huang, Yi-Lun; Chao, Wei-Ting; Chang, Yuan Jay; Liao, Chen-Pan; Wang, Pi-Han; Tso, I-Min</span> (<span class="year">2024</span>)</a></dt>
+<dd><span class="title">Bacteria inhabiting spider webs enhance host silk extensibility</span></dd>
+<dd><span class="journal">Scientific Reports</span> <span class="vol">14: 11011</span></dd>
+</dl>
+<h3 id="tocid_5">於 2023 發表</h3>
+<dl class="publications_list">
+<dt><a href="https://doi.org/10.1371/journal.pone.0290262"><span class="author">Siriyah, Siti Latifatus; Tso, I-Min</span> (<span class="year">2023</span>)</a></dt>
+<dd><span class="title">Alkaline water as a potential agent for biting midge control: Managing effectiveness and non-target organism impact evaluation</span></dd>
+<dd><span class="journal">PLOS ONE</span> <span class="vol">18: e0290262</span></dd>
+<dt><a href="https://doi.org/10.1007/s00265-023-03291-0"><span class="author">Lo, Yun-Chia; Blamires, Sean J.; Liao, Chen-Pan; Tso, I-Min</span> (<span class="year">2023</span>)</a></dt>
+<dd><span class="title">Nocturnal and diurnal predator and prey interactions with crab spider color polymorphs</span></dd>
+<dd><span class="journal">Behavioral Ecology and Sociobiology</span> <span class="vol">77: 19</span></dd>
+</dl>
+<h3 id="tocid_6">於 2022 發表</h3>
+<dl class="publications_list">
+<dt><a href="https://doi.org/10.1007/s00265-022-03249-8"><span class="author">Zhang, Shichang; Leu, Yin-Chin; Chou, Hao-Hai; Liao, Chen-Pan; Piorkowski, Dakota; Tso, I-Min</span> (<span class="year">2022</span>)</a></dt>
+<dd><span class="title">Two coinhabitants visually lure prey to host territory through a shared conspicuous trait</span></dd>
+<dd><span class="journal">Behavioral Ecology and Sociobiology</span> <span class="vol">76: 145</span></dd>
+</dl>
+<h3 id="tocid_7">於 2021 發表</h3>
+<dl class="publications_list">
+<dt><a href="https://doi.org/10.3390/molecules26123500"><span class="author">Piorkowski, Dakota; He, Bo-Ching; Blamires, Sean J.; Tso, I-Min; Kane, D. M.</span> (<span class="year">2021</span>)</a></dt>
+<dd><span class="title">Nanoscale material heterogeneity of glowworm capture threads revealed by AFM</span></dd>
+<dd><span class="journal">Molecules</span> <span class="vol">26: 3500</span></dd>
+<dt><a href="https://doi.org/10.1007/s00114-021-01724-2"><span class="author">Piorkowski, Dakota; Liao, Chen-Pan; Blackledge, Todd A.; Tso, I-Min</span> (<span class="year">2021</span>)</a></dt>
+<dd><span class="title">Size-related increase in inducible mechanical variability of major ampullate silk in a huntsman spider (Araneae: Sparassidae)</span></dd>
+<dd><span class="journal">The Science of Nature</span> <span class="vol">108: 22</span></dd>
+<dt><a href="https://doi.org/10.1016/j.jmbbm.2020.104200"><span class="author">Piorkowski, Dakota; Liao, Chen-Pan; Joel, Anna-Christin; Wu, Chung-Lin; Doran, N. E.; Blamires, Sean J.; Pugno, Nicola M.; Tso, I-Min</span> (<span class="year">2021</span>)</a></dt>
+<dd><span class="title">Adhesion of spider cribellate silk enhanced in high humidity by mechanical plasticization of the underlying fiber</span></dd>
+<dd><span class="journal">Journal of the Mechanical Behavior of Biomedical Materials</span> <span class="vol">114: 104200</span></dd>
+</dl>
+<h3 id="tocid_8">於 2020 發表</h3>
+<dl class="publications_list">
+<dt><a href="https://doi.org/10.1371/journal.pone.0241829"><span class="author">Kelly, Sean P.; Huang, Kun-Ping; Liao, Chen-Pan; Khasanah, Riza Ariyani Nur; Chien, Forest Shih-Sen; Hu, Jwu-Sheng; Wu, Chung-Lin; Tso, I-Min</span> (<span class="year">2020</span>)</a></dt>
+<dd><span class="title">Mechanical and structural properties of major ampullate silk from spiders fed carbon nanomaterials</span></dd>
+<dd><span class="journal">PLOS ONE</span> <span class="vol">15: e0241829</span></dd>
+<dt><a href="https://doi.org/10.3390/polym12051013"><span class="author">Wu, Hsuan-Chen; Pandey, Aditi; Chang, Liang-Yu; Hsu, Chieh-Yun; Yang, Thomas C.-K.; Tso, I-Min; Sheu, Hwo-Shuenn; Yang, Jen-Chang</span> (<span class="year">2020</span>)</a></dt>
+<dd><span class="title">Hydrothermal effect on mechanical properties of <em>Nephila pilipes</em> spidroin</span></dd>
+<dd><span class="journal">Polymers</span> <span class="vol">12: 1013</span></dd>
+<dt><a href="https://doi.org/10.1111/1365-2435.13532"><span class="author">Peng, Po; Stuart-Fox, Devi; Chen, Szu-Wei; Tan, Eunice J.; Kuo, Guan-Lin; Blamires, Sean J.; Tso, I-Min; Elgar, Mark A.</span> (<span class="year">2020</span>)</a></dt>
+<dd><span class="title">High contrast yellow mosaic patterns are prey attractants for orb-weaving spiders</span></dd>
+<dd><span class="journal">Functional Ecology</span> <span class="vol">34: 853&ndash;864</span></dd>
+<dt><a href="https://doi.org/10.1242/jeb.215269"><span class="author">Piorkowski, Dakota; Blackledge, Todd A.; Liao, Chen-Pan; Joel, Anna-Christin; Wei&szlig;bach, Margret; Wu, Chung-Lin; Tso, I-Min</span> (<span class="year">2020</span>)</a></dt>
+<dd><span class="title">Uncoiling springs promote mechanical functionality of spider cribellate silk</span></dd>
+<dd><span class="journal">Journal of Experimental Biology</span> <span class="vol">223: jeb215269</span></dd>
+</dl>
+<h3 id="tocid_9">於 2019 發表</h3>
+<dl class="publications_list">
+<dt><a href="https://doi.org/10.1111/1365-2435.13326"><span class="author">Liao, Hsien-Chun; Liao, Chen-Pan; Blamires, Sean J.; Tso, I-Min</span> (<span class="year">2019</span>)</a></dt>
+<dd><span class="title">Multifunctionality of an arthropod predator's body coloration</span></dd>
+<dd><span class="journal">Functional Ecology</span> <span class="vol">33: 1067&ndash;1075</span></dd>
+<dt><a href="https://doi.org/10.1242/jeb.214981"><span class="author">Zhang, Shichang; Piorkowski, Dakota; Lin, Wan-Rou; Lee, Yi-Ru; Liao, Chen-Pan; Wang, Pi-Han; Tso, I-Min</span> (<span class="year">2019</span>)</a></dt>
+<dd><span class="title">Nitrogen inaccessibility protects spider silk from bacterial growth</span></dd>
+<dd><span class="journal">Journal of Experimental Biology</span> <span class="vol">222: jeb214981</span></dd>
+</dl>
+<h3 id="tocid_10">於 2018 發表</h3>
+<dl class="publications_list">
+<dt><a href="https://doi.org/10.2476/asjaa.67.23"><span class="author">Yamasaki, Takeshi; Yamaguchi, Marika; Phung, Luong Thi Hong; Huang, Pao-Shen; Tso, I-Min</span> (<span class="year">2018</span>)</a></dt>
+<dd><span class="title">Redescription of <em>Chrysilla lauta</em> Thorell 1887 (Araneae: Salticidae) based on the comparison with the holotype, and DNA barcoding</span></dd>
+<dd><span class="journal">Acta Arachnologica</span> <span class="vol">67: 23&ndash;29</span></dd>
+<dt><a href="https://doi.org/10.1016/j.anbehav.2018.06.016"><span class="author">Zhang, Shichang; Yip, Ho-Yin; Lee, Ming-Yu; Liu, Li; Piorkowski, Dakota; Liao, Chen-Pan; Tso, I-Min</span> (<span class="year">2018</span>)</a></dt>
+<dd><span class="title">Vision-mediated courtship in a nocturnal arthropod</span></dd>
+<dd><span class="journal">Animal Behaviour</span> <span class="vol">142: 185&ndash;190</span></dd>
+<dt><a href="https://doi.org/10.1111/jzo.12562"><span class="author">Piorkowski, Dakota; Blackledge, Todd A.; Liao, Chen-Pan; Doran, N. E.; Wu, Chung-Lin; Blamires, Sean J.; Tso, I-Min</span> (<span class="year">2018</span>)</a></dt>
+<dd><span class="title">Humidity-dependent mechanical and adhesive properties of <em>Arachnocampa tasmaniensis</em> capture threads</span></dd>
+<dd><span class="journal">Journal of Zoology</span> <span class="vol">305: 256&ndash;266</span></dd>
+<dt><a href="https://doi.org/10.1093/aesa/say003"><span class="author">Chen, Yen-Ting; Yeh, L. S.; Tso, I-Min; Lin, Hui-Chen; Lin, Liang-Kong; Lin, Chung-Ping</span> (<span class="year">2018</span>)</a></dt>
+<dd><span class="title">Evidence of trait shifts in response to forest disturbance in Taiwanese <em>Carabus masuzoi</em> (Coleoptera: Carabidae)</span></dd>
+<dd><span class="journal">Annals of the Entomological Society of America</span> <span class="vol">111: 98&ndash;102</span></dd>
+<dt><a href="https://doi.org/10.1371/journal.pone.0192005"><span class="author">Blamires, Sean J.; Nobbs, Madeleine; Martens, Penny J.; Tso, I-Min; Chuang, Wei-Tsung; Chang, Chung-Kai; Sheu, Hwo-Shuenn</span> (<span class="year">2018</span>)</a></dt>
+<dd><span class="title">Multiscale mechanisms of nutritionally induced property variation in spider silks</span></dd>
+<dd><span class="journal">PLOS ONE</span> <span class="vol">13: e0192005</span></dd>
+<dt><a href="https://doi.org/10.1111/jzo.12507"><span class="author">Piorkowski, Dakota; Blamires, Sean J.; Doran, N. E.; Liao, Chen-Pan; Wu, Chung-Lin; Tso, I-Min</span> (<span class="year">2018</span>)</a></dt>
+<dd><span class="title">Ontogenetic shift toward stronger, tougher silk of a web-building, cave-dwelling spider</span></dd>
+<dd><span class="journal">Journal of Zoology</span> <span class="vol">304: 81&ndash;89</span></dd>
+</dl>
+<h3 id="tocid_11">於 2017 發表</h3>
+<dl class="publications_list">
+<dt><a href="https://doi.org/10.1016/j.anbehav.2017.06.016"><span class="author">Lai, Chih-Wei; Zhang, Shichang; Piorkowski, Dakota; Liao, Chen-Pan; Tso, I-Min</span> (<span class="year">2017</span>)</a></dt>
+<dd><span class="title">A trap and a lure: dual function of a nocturnal animal construction</span></dd>
+<dd><span class="journal">Animal Behaviour</span> <span class="vol">130: 159&ndash;164</span></dd>
+<dt><a href="https://doi.org/10.1242/jeb.153569"><span class="author">Cheng, Ren-Chung; Zhang, Shichang; Chen, Yu-Chun; Lee, Chia-Yi; Chou, Yi-Ling; Ye, Hui-Ying; Piorkowski, Dakota; Liao, Chen-Pan; Tso, I-Min</span> (<span class="year">2017</span>)</a></dt>
+<dd><span class="title">Nutrients intake determines the post-maturity molting in the golden orb-web spider <em>Nephila pilipes</em> (Araneae: Nephilidae)</span></dd>
+<dd><span class="journal">Journal of Experimental Biology</span> <span class="vol">220: 2260&ndash;2264</span></dd>
+<dt><a href="https://doi.org/10.1146/annurev-ento-031616-035615"><span class="author">Blamires, Sean J.; Blackledge, Todd A.; Tso, I-Min</span> (<span class="year">2017</span>)</a></dt>
+<dd><span class="title">Physicochemical property variation in spider silk: ecology, evolution, and synthetic production</span></dd>
+<dd><span class="journal">Annual Review of Entomology</span> <span class="vol">62: 443&ndash;460</span></dd>
+<dt><a href="https://doi.org/10.1007/978-3-319-65717-2_6"><span class="author">Blamires, Sean J.; Zhang, Shichang; Tso, I-Min</span> (<span class="year">2017</span>)</a></dt>
+<dd><span class="title">Webs: diversity, structure and function</span></dd>
+<dd><span class="journal">In: Behaviour and Ecology of Spiders (book chapter), Springer</span> <span class="vol">pp. 137&ndash;164</span></dd>
+</dl>
+<h3 id="tocid_12">於 2016 發表</h3>
+<dl class="publications_list">
+<dt><a href="https://doi.org/10.3390/ijms17081294"><span class="author">Blamires, Sean J.; Kasumovic, Michael M.; Tso, I-Min; Martens, Penny J.; Hook, James M.; Rawal, Aditya</span> (<span class="year">2016</span>)</a></dt>
+<dd><span class="title">Evidence of decoupling protein structure from spidroin expression in spider dragline silks</span></dd>
+<dd><span class="journal">International Journal of Molecular Sciences</span> <span class="vol">17: 1294</span></dd>
+<dt><a href="https://doi.org/10.1111/eth.12512"><span class="author">Tso, I-Min; Zhang, Shichang; Tan, Wei-Li; Peng, Po; Blamires, Sean J.</span> (<span class="year">2016</span>)</a></dt>
+<dd><span class="title">Prey luring coloration of a nocturnal semi-aquatic predator</span></dd>
+<dd><span class="journal">Ethology</span> <span class="vol">122: 671&ndash;681</span></dd>
+<dt><a href="https://doi.org/10.1111/jbi.12674"><span class="author">Su, Yong-Chao; Brown, Rafe M.; Chang, Yung-Hau; Lin, Chung-Ping; Tso, I-Min</span> (<span class="year">2016</span>)</a></dt>
+<dd><span class="title">Did a Miocene&ndash;Pliocene island isolation sequence structure diversification of funnel web spiders in the Taiwan-Ryukyu Archipelago?</span></dd>
+<dd><span class="journal">Journal of Biogeography</span> <span class="vol">43: 991&ndash;1003</span></dd>
+<dt><a href="https://doi.org/10.1038/srep26383"><span class="author">Blamires, Sean J.; Tseng, Yi-Hsuan; Wu, Chung-Lin; Toft, S&oslash;ren; Raubenheimer, David; Tso, I-Min</span> (<span class="year">2016</span>)</a></dt>
+<dd><span class="title">Spider web and silk performance landscapes across nutrient space</span></dd>
+<dd><span class="journal">Scientific Reports</span> <span class="vol">6: 26383</span></dd>
+<dt><a href="https://doi.org/10.1007/978-3-319-40740-1_13"><span class="author">Zhang, Shichang; Tso, I-Min</span> (<span class="year">2016</span>)</a></dt>
+<dd><span class="title">Spider silk: factors affecting mechanical properties and biomimetic applications</span></dd>
+<dd><span class="journal">In: Extracellular Composite Matrices in Arthropods (book chapter), Springer</span> <span class="vol">pp. 489&ndash;513</span></dd>
+</dl>
+<h3 id="tocid_13">於 2015 發表</h3>
+<dl class="publications_list">
+<dt><a href="https://doi.org/10.1016/j.landurbplan.2015.07.004"><span class="author">Huang, Pao-Shen; Tsai, Su-Mei; Lin, Hui-Chen; Tso, I-Min</span> (<span class="year">2015</span>)</a></dt>
+<dd><span class="title">Do Biotope Area Factor values reflect ecological effectiveness of urban landscapes? A case study on university campuses in central Taiwan</span></dd>
+<dd><span class="journal">Landscape and Urban Planning</span> <span class="vol">143: 143&ndash;149</span></dd>
+<dt><a href="https://doi.org/10.1016/j.anbehav.2015.07.001"><span class="author">Lin, Tai-Shen; Zhang, Shichang; Liao, Chen-Pan; Hebets, Eileen A.; Tso, I-Min</span> (<span class="year">2015</span>)</a></dt>
+<dd><span class="title">A dual function of white coloration in a nocturnal spider <em>Dolomedes raptor</em> (Araneae: Pisauridae)</span></dd>
+<dd><span class="journal">Animal Behaviour</span> <span class="vol">108: 25&ndash;32</span></dd>
+<dt><a href="https://doi.org/10.1038/srep09543"><span class="author">Yeh, Chien-Wei; Blamires, Sean J.; Liao, Chen-Pan; Tso, I-Min</span> (<span class="year">2015</span>)</a></dt>
+<dd><span class="title">Top down and bottom up selection drives variations in frequency and form of a visual signal</span></dd>
+<dd><span class="journal">Scientific Reports</span> <span class="vol">5: 9543</span></dd>
+<dt><a href="https://doi.org/10.1016/j.anbehav.2014.12.028"><span class="author">Zhang, Shichang; Chen, Hong-Lin; Chen, Kuan-Yu; Huang, Jian-Jun; Chang, Chia-Chen; Piorkowski, Dakota; Liao, Chen-Pan; Tso, I-Min</span> (<span class="year">2015</span>)</a></dt>
+<dd><span class="title">A nocturnal cursorial predator attracts flying prey with a visual lure</span></dd>
+<dd><span class="journal">Animal Behaviour</span> <span class="vol">102: 119&ndash;125</span></dd>
+<dt><a href="https://doi.org/10.1021/acs.biomac.5b00006"><span class="author">Blamires, Sean J.; Liao, Chen-Pan; Chang, Chung-Kai; Chuang, Yu-Chun; Wu, Chung-Lin; Blackledge, Todd A.; Sheu, Hwo-Shuenn; Tso, I-Min</span> (<span class="year">2015</span>)</a></dt>
+<dd><span class="title">Mechanical performance of spider silk is robust to nutrient-mediated changes in protein composition</span></dd>
+<dd><span class="journal">Biomacromolecules</span> <span class="vol">16: 1218&ndash;1225</span></dd>
+<dt><a href="https://doi.org/10.1098/rsos.140479"><span class="author">Blamires, Sean J.; Piorkowski, Dakota; Chuang, Angela; Tseng, Yi-Hsuan; Toft, S&oslash;ren; Tso, I-Min</span> (<span class="year">2015</span>)</a></dt>
+<dd><span class="title">Can differential nutrient extraction explain property variations in a predatory trap?</span></dd>
+<dd><span class="journal">Royal Society Open Science</span> <span class="vol">2: 140479</span></dd>
+<dt><a href="https://doi.org/10.1098/rsos.150007"><span class="author">Zhang, Shichang; Mao, Kuei-Kai; Lin, Po-Ting; Ho, Chiu-Ju; Hung, Wei; Piorkowski, Dakota; Liao, Chen-Pan; Tso, I-Min</span> (<span class="year">2015</span>)</a></dt>
+<dd><span class="title">Crypsis via leg clustering: twig masquerading in a spider</span></dd>
+<dd><span class="journal">Royal Society Open Science</span> <span class="vol">2: 150007</span></dd>
+<dt><a href="https://doi.org/10.1007/s00265-014-1824-6"><span class="author">Kuntner, Matja&#382;; Pristov&#353;ek &#268;andek, Ur&#353;ka; Cheng, Ren-Chung; Li, Daiqin; Zhang, Shichang; Tso, I-Min; Liao, Chen-Pan; Miller, Jeremy A.; Kralj-Fi&#353;er, Simona</span> (<span class="year">2015</span>)</a></dt>
+<dd><span class="title">Eunuch supremacy: evolution of post-mating spider emasculation</span></dd>
+<dd><span class="journal">Behavioral Ecology and Sociobiology</span> <span class="vol">69: 117&ndash;126</span></dd>
+</dl>
+<h3 id="tocid_14">於 2014 發表</h3>
+<dl class="publications_list">
+<dt><a href="https://doi.org/10.1007/s10342-014-0808-4"><span class="author">Huang, Pao-Shen; Lin, Hui-Chen; Lin, Chung-Ping; Tso, I-Min</span> (<span class="year">2014</span>)</a></dt>
+<dd><span class="title">The effect of thinning on ground spider diversity and microenvironmental factors of a subtropical spruce plantation forest in East Asia</span></dd>
+<dd><span class="journal">European Journal of Forest Research</span> <span class="vol">133: 919&ndash;930</span></dd>
+<dt><a href="https://doi.org/10.1007/s00265-014-1736-5"><span class="author">Blamires, Sean J.; Hou, Chueh; Chen, Lin-Fei; Liao, Chen-Pan; Tso, I-Min</span> (<span class="year">2014</span>)</a></dt>
+<dd><span class="title">A predator's body coloration enhances its foraging profitability by day and night</span></dd>
+<dd><span class="journal">Behavioral Ecology and Sociobiology</span> <span class="vol">68: 1253&ndash;1260</span></dd>
+<dt><a href="https://doi.org/10.1038/srep05058"><span class="author">Liu, Min-Hui; Blamires, Sean J.; Liao, Chen-Pan; Tso, I-Min</span> (<span class="year">2014</span>)</a></dt>
+<dd><span class="title">Evidence of bird dropping masquerading by a spider to avoid predators</span></dd>
+<dd><span class="journal">Scientific Reports</span> <span class="vol">4: 5058</span></dd>
+<dt><a href="https://doi.org/10.1016/j.orgel.2014.02.002"><span class="author">Chang, Ting-Hao; Liao, Chen-Pan; Tsai, Jen-Ching; Lee, Chun-Yi; Hwang, Jenn-Chang; Tso, I-Min; Chueh, Yu-Lun; Lyu, Ping-Chiang; Gan, J. Y.</span> (<span class="year">2014</span>)</a></dt>
+<dd><span class="title">Natural polyelectrolyte: major ampullate spider silk for electrolyte organic field-effect transistors</span></dd>
+<dd><span class="journal">Organic Electronics</span> <span class="vol">15: 954&ndash;960</span></dd>
+<dt><a href="https://doi.org/10.1371/journal.pone.0088487"><span class="author">Blamires, Sean J.; Sahni, Vasav; Dhinojwala, Ali; Blackledge, Todd A.; Tso, I-Min</span> (<span class="year">2014</span>)</a></dt>
+<dd><span class="title">Nutrient deprivation induces property variations in spider gluey silk</span></dd>
+<dd><span class="journal">PLOS ONE</span> <span class="vol">9: e88487</span></dd>
+</dl>
+<h3 id="tocid_15">於 2013 發表</h3>
+<dl class="publications_list">
+<dt><a href="https://doi.org/10.1021/bm400803z"><span class="author">Blamires, Sean J.; Wu, Chao-Chia; Wu, Chung-Lin; Sheu, Hwo-Shuenn; Tso, I-Min</span> (<span class="year">2013</span>)</a></dt>
+<dd><span class="title">Uncovering spider silk nanocrystalline variations that facilitate wind-induced mechanical property changes</span></dd>
+<dd><span class="journal">Biomacromolecules</span> <span class="vol">14: 3484&ndash;3490</span></dd>
+<dt><a href="https://doi.org/10.1242/jeb.083618"><span class="author">Wu, Chao-Chia; Blamires, Sean J.; Wu, Chung-Lin; Tso, I-Min</span> (<span class="year">2013</span>)</a></dt>
+<dd><span class="title">Wind induces variations in spider web geometry and sticky spiral droplet volume</span></dd>
+<dd><span class="journal">Journal of Experimental Biology</span> <span class="vol">216: 3342&ndash;3349</span></dd>
+<dt><a href="https://doi.org/10.1007/s00265-013-1493-x"><span class="author">Blamires, Sean J.; Hou, Chueh; Chen, Lin-Fei; Liao, Chen-Pan; Tso, I-Min</span> (<span class="year">2013</span>)</a></dt>
+<dd><span class="title">Three-dimensional barricading of a predatory trap reduces predation and enhances prey capture</span></dd>
+<dd><span class="journal">Behavioral Ecology and Sociobiology</span> <span class="vol">67: 709&ndash;714</span></dd>
+<dt><a href="https://doi.org/10.1016/j.cub.2012.11.057"><span class="author">Peng, Po; Blamires, Sean J.; Agnarsson, Ingi; Lin, Hui-Chen; Tso, I-Min</span> (<span class="year">2013</span>)</a></dt>
+<dd><span class="title">A color-mediated mutualism between two arthropod predators</span></dd>
+<dd><span class="journal">Current Biology</span> <span class="vol">23: 172&ndash;176</span></dd>
+<dt><a href="https://doi.org/10.1371/journal.pone.0054558"><span class="author">Blamires, Sean J.; Tso, I-Min</span> (<span class="year">2013</span>)</a></dt>
+<dd><span class="title">Nutrient-mediated architectural plasticity of a predatory trap</span></dd>
+<dd><span class="journal">PLOS ONE</span> <span class="vol">8: e54558</span></dd>
+<dt><a href="https://doi.org/10.1007/978-3-642-33989-9_23"><span class="author">Tso, I-Min</span> (<span class="year">2013</span>)</a></dt>
+<dd><span class="title">Insect view of orb spider body colorations</span></dd>
+<dd><span class="journal">In: Spider Ecophysiology (book chapter), Springer</span> <span class="vol">pp. 319&ndash;332</span></dd>
+</dl>
+<h3 id="tocid_16">於 2012 發表</h3>
+<dl class="publications_list">
+<dt><a href="https://doi.org/10.1016/j.anbehav.2012.07.018"><span class="author">Danielson-Fran&ccedil;ois, Anne; Hou, Chueh; Cole, Nina; Tso, I-Min</span> (<span class="year">2012</span>)</a></dt>
+<dd><span class="title">Scramble competition for moulting females as a driving force for extreme male dwarfism in spiders</span></dd>
+<dd><span class="journal">Animal Behaviour</span> <span class="vol">84: 937&ndash;945</span></dd>
+<dt><a href="https://doi.org/10.1098/rsif.2012.0277"><span class="author">Blamires, Sean J.; Wu, Chung-Lin; Blackledge, Todd A.; Tso, I-Min</span> (<span class="year">2012</span>)</a></dt>
+<dd><span class="title">Post-secretion processing influences spider silk performance</span></dd>
+<dd><span class="journal">Journal of the Royal Society Interface</span> <span class="vol">9: 2479&ndash;2487</span></dd>
+<dt><a href="https://doi.org/10.1111/j.1095-8312.2012.01884.x"><span class="author">Blamires, Sean J.; Wu, Chung-Lin; Blackledge, Todd A.; Tso, I-Min</span> (<span class="year">2012</span>)</a></dt>
+<dd><span class="title">Environmentally induced post-spin property changes in spider silks: influences of web type, spidroin composition and ecology</span></dd>
+<dd><span class="journal">Biological Journal of the Linnean Society</span> <span class="vol">106: 580&ndash;588</span></dd>
+<dt><a href="https://doi.org/10.1371/journal.pone.0031626"><span class="author">Blamires, Sean J.; Wu, Chung-Lin; Tso, I-Min</span> (<span class="year">2012</span>)</a></dt>
+<dd><span class="title">Variation in protein intake induces variation in spider silk expression</span></dd>
+<dd><span class="journal">PLOS ONE</span> <span class="vol">7: e31626</span></dd>
+<dt><a href="https://doi.org/10.1093/beheco/arr152"><span class="author">Blamires, Sean J.; Lai, Cheng-Hui; Cheng, Ren-Chung; Liao, Chen-Pan; Shen, Pao-Sheng; Tso, I-Min</span> (<span class="year">2012</span>)</a></dt>
+<dd><span class="title">Body spot coloration of a nocturnal sit-and-wait predator visually lures prey</span></dd>
+<dd><span class="journal">Behavioral Ecology</span> <span class="vol">23: 69&ndash;74</span></dd>
+</dl>
+<h3 id="tocid_17">於 2011 發表</h3>
+<dl class="publications_list">
+<dt><a href="https://zoolstud.sinica.edu.tw/Journals/50.6/705.html"><span class="author">Huang, Pao-Shen; Tso, I-Min; Lin, Hui-Chen; Lin, Liang-Kong; Lin, Chung-Ping</span> (<span class="year">2011</span>)</a></dt>
+<dd><span class="title">Effects of thinning on spider diversity of an East Asian subtropical plantation forest</span></dd>
+<dd><span class="journal">Zoological Studies</span> <span class="vol">50: 705&ndash;717</span></dd>
+<dt><a href="https://doi.org/10.1007/s00265-011-1245-8"><span class="author">Tseng, Huei-Jen; Cheng, Ren-Chung; Wu, Sheng-Hai; Blamires, Sean J.; Tso, I-Min</span> (<span class="year">2011</span>)</a></dt>
+<dd><span class="title">Trap barricading and decorating by a well-armored sit-and-wait predator: extra protection or prey attraction?</span></dd>
+<dd><span class="journal">Behavioral Ecology and Sociobiology</span> <span class="vol">65: 2351&ndash;2359</span></dd>
+<dt><a href="https://doi.org/10.2108/zsj.28.47"><span class="author">Su, Yong-Chao; Chang, Yung-Hau; Smith, Deborah; Zhu, Ming-Sheng; Kuntner, Matja&#382;; Tso, I-Min</span> (<span class="year">2011</span>)</a></dt>
+<dd><span class="title">Biogeography and speciation patterns of the golden orb spider genus <em>Nephila</em> (Araneae: Nephilidae) in Asia</span></dd>
+<dd><span class="journal">Zoological Science</span> <span class="vol">28: 47&ndash;55</span></dd>
+<dt><a href="https://doi.org/10.1016/j.anbehav.2011.01.022"><span class="author">Blamires, Sean J.; Chao, Yi-Chi; Liao, Chen-Pan; Tso, I-Min</span> (<span class="year">2011</span>)</a></dt>
+<dd><span class="title">Multiple prey cues induce foraging flexibility in a trap-building predator</span></dd>
+<dd><span class="journal">Animal Behaviour</span> <span class="vol">81: 955&ndash;961</span></dd>
+<dt><a href="https://doi.org/10.1098/rspb.2010.1896"><span class="author">Huang, Jun-Nan; Cheng, Ren-Chung; Li, Daiqin; Tso, I-Min</span> (<span class="year">2011</span>)</a></dt>
+<dd><span class="title">Salticid predation as one potential driving force of ant mimicry in jumping spiders</span></dd>
+<dd><span class="journal">Proceedings of the Royal Society B: Biological Sciences</span> <span class="vol">278: 1356&ndash;1364</span></dd>
+<dt><a href="https://doi.org/10.1017/CBO9780511974496.004"><span class="author">Herberstein, Marie E.; Tso, I-Min</span> (<span class="year">2011</span>)</a></dt>
+<dd><span class="title">Spider webs: evolution, diversity and plasticity</span></dd>
+<dd><span class="journal">In: Spider Behaviour: Flexibility and Versatility (book chapter), Cambridge University Press</span> <span class="vol">pp. 57&ndash;98</span></dd>
+</dl>
+<h3 id="tocid_18">於 2010 發表</h3>
+<dl class="publications_list">
+<dt><a href="https://doi.org/10.1242/jeb.046730"><span class="author">Blamires, Sean J.; Chao, I-C.; Tso, I-Min</span> (<span class="year">2010</span>)</a></dt>
+<dd><span class="title">Prey type, vibrations and handling interactively influence spider silk expression</span></dd>
+<dd><span class="journal">Journal of Experimental Biology</span> <span class="vol">213: 3906&ndash;3910</span></dd>
+<dt><a href="https://doi.org/10.1016/j.anbehav.2010.09.011"><span class="author">Blamires, Sean J.; Lee, Yat-Hung; Chang, Chia-Ming; Lin, Ing-Ting; Chen, Jou-An; Lin, Tzu-Yi; Tso, I-Min</span> (<span class="year">2010</span>)</a></dt>
+<dd><span class="title">Multiple structures interactively influence prey capture efficiency in spider orb webs</span></dd>
+<dd><span class="journal">Animal Behaviour</span> <span class="vol">80: 947&ndash;953</span></dd>
+<dt><a href="https://doi.org/10.1242/jeb.037291"><span class="author">Cheng, Ren-Chung; Yang, En-Cheng; Lin, Chung-Ping; Herberstein, Marie E.; Tso, I-Min</span> (<span class="year">2010</span>)</a></dt>
+<dd><span class="title">Insect form vision as one potential shaping force of spider web decoration design</span></dd>
+<dd><span class="journal">Journal of Experimental Biology</span> <span class="vol">213: 759&ndash;768</span></dd>
+<dt><a href="https://doi.org/10.2476/asjaa.59.31"><span class="author">Tanikawa, Akio; Chang, Yung-Hau; Tso, I-Min</span> (<span class="year">2010</span>)</a></dt>
+<dd><span class="title">Taxonomic revision of Taiwanese and Japanese <em>Cyrtophora</em> spiders hitherto identified with <em>C. moluccensis</em> (Arachnida: Araneae), using molecular and morphological data</span></dd>
+<dd><span class="journal">Acta Arachnologica</span> <span class="vol">59: 31&ndash;38</span></dd>
+</dl>
+<h3 id="tocid_19">於 2009 發表</h3>
+<dl class="publications_list">
+<dt><a href="../lib/people_lib_pub/2009_Liao_CP__Chi_KJ__%20Tso_IM.pdf"><span class="author">Liao, Chen-Pan; Chi, Kai-Jung; Tso, I-Min</span> (<span class="year">2009</span>)</a></dt>
+<dd><span class="title">The effects of wind on trap structural and material properties of a sit-and-wait predator</span></dd>
+<dd><span class="journal">Behavioral Ecology</span> <span class="vol">20: 1194&ndash;1203</span></dd>
+<dt><a href="../lib/people_lib_pub/2009_Fan_CM__Yang_EC__%20Tso_IM.pdf"><span class="author">Fan, Chun-Min; Yang, En-Cheng, Tso, I-Min</span> (<span class="year">2009</span>)</a></dt>
+<dd><span class="title">Hunting efficiency and predation risk shapes the color-associated foraging traits of a predator.</span></dd>
+<dd><span class="journal">Behavioral Ecology</span> <span class="vol">20: 808&ndash;816</span></dd>
+<dt><a href="../lib/people_lib_pub/2009_Tseng_L__Tso_IM.pdf"><span class="author">Tseng, Ling; Tso, I-Min</span> (<span class="year">2009</span>)</a></dt>
+<dd><span class="title">A risky defence by a spider using conspicuous decoys resembling itself in appearance.</span></dd>
+<dd><span class="journal">Animal Behaviour</span> <span class="vol">78: 425&ndash;431</span></dd>
+<dt><a href="https://doi.org/10.11646/zootaxa.2164.1.6"><span class="author">Zhang, Feng; Zhu, Ming-Sheng; Tso, I-Min</span> (<span class="year">2009</span>)</a></dt>
+<dd><span class="title">Review of the genus <em>Hongkongia</em> (Araneae: Gnaphosidae) from China</span></dd>
+<dd><span class="journal">Zootaxa</span> <span class="vol">2164: 61&ndash;68</span></dd>
+</dl>
+<h3 id="tocid_20">於 2008 發表</h3>
+<dl class="publications_list">
+<dt><span class="author">Huang, Shao-Chang; Norval, Gerrut; Wei, Chia-Shian; Tso, I-Min</span> (<span class="year">2008</span>)</dt>
+<dd><span class="title">Effects of the brown anole invasion and betelnut palm planting on arthropod diversity in southern Taiwan.</span></dd>
+<dd><span class="journal">Zoological Science</span> <span class="vol">25: 1121&ndash;1129</span></dd>
+<dt><a href="../lib/people_lib_pub/2008_Huang_SC__Norval_G__Tso_IM.pdf"><span class="author">Huang, Shao-Chang; Norval, Gerrut; Tso, I-Min</span> (<span class="year">2008</span>)</a></dt>
+<dd><span class="title">Predation by an exotic lizard,<em> Anolis sagrei</em>, alters the ant community structure in betelnut palm plantations in southern Taiwan.</span></dd>
+<dd><span class="journal">Ecological Entomology</span> <span class="vol">33:569&ndash;576</span></dd>
+<dt><span class="author">Chuang, Chih-Yuan; Yang, En-Cheng; Tso, I-Min</span> (<span class="year">2008</span>)</dt>
+<dd><span class="title">Deceptive color signaling in the night: a nocturnal predator attracts prey with visual lures.</span></dd>
+<dd><span class="journal">Behavioral Ecology</span> <span class="vol">19:237&ndash;244</span></dd>
+</dl>
+<h3 id="tocid_21">於 2007 發表</h3>
+<dl class="publications_list">
+<dt><a href="../lib/people_lib_pub/2007_Cheng_RC__Tso_IM.pdf"><span class="author">Cheng, Ren-Chung; Tso, I-Min</span> (<span class="year">2007</span>)</a></dt>
+<dd><span class="title">Signaling by decorating webs: luring prey or deterring predators?</span></dd>
+<dd><span class="journal">Behavioral Ecology</span> <span class="vol">18:1085&ndash;1091</span></dd>
+<dt><a href="../lib/people_lib_pub/2007_Chuang_CY__Yang_EC__Tso_IM.pdf"><span class="author">Chuang, Chih-Yuan; Yang, En-Cheng; Tso, I-Min</span> (<span class="year">2007</span>)</a></dt>
+<dd><span class="title">Diurnal and nocturnal prey luring of a colorful predator.</span></dd>
+<dd><span class="journal">Journal of Experimental Biology</span> <span class="vol">210:3830&ndash;3837</span></dd>
+<dt><span class="author">Su, Yong-Chao; Chang, Yung-Hau; Lee, Sin-Che; Tso, I-Min</span> (<span class="year">2007</span>)</dt>
+<dd><span class="title">Phylogeography of the giant wood spider (<em>Nephila pilipes</em>, Araneae) from Asian-Australian regions.</span></dd>
+<dd><span class="journal">Journal of Biogeography</span> <span class="vol">34:177&ndash;191</span></dd>
+<dt><span class="author">Tso, I-Min; Chiang, Shu-Ya; Blackledge, Todd A.</span> (<span class="year">2007</span>)</dt>
+<dd><span class="title">Does the giant wood spider <em>Nephila pilipes</em> respond to prey variation by altering web or silk properties?</span></dd>
+<dd><span class="journal">Ethology</span> <span class="vol">113:324&ndash;333</span></dd>
+<dt><span class="author">Tso, I-Min; Huang, Jen-Pan; Liao, Chen-Pan</span> (<span class="year">2007</span>)</dt>
+<dd><span class="title">Nocturnal hunting of a brightly coloured sit-and-wait predator.</span></dd>
+<dd><span class="journal">Animal Behaviour</span> <span class="vol">74:787&ndash;793</span></dd>
+</dl>
+<h3 id="tocid_22">於 2006 發表</h3>
+<dl class="publications_list">
+<dt><span class="author">Hirotsugu, Ono; Chang, Yung-Hau; Tso, I-Min</span> (<span class="year">2006</span>)</dt>
+<dd><span class="title">Three new spiders of the families Theridiidae and Anapidae (Araneae) from southern Taiwan.</span></dd>
+<dd><span class="journal">Memoirs of the National Science Museum (Tokyo)</span> <span class="vol">44:71&ndash;82</span></dd>
+<dt><span class="author">Tanikawa, Akio; Chang, Yung-Hau; Tso, I-Min</span> (<span class="year">2006</span>)</dt>
+<dd><span class="title">Identity of a Japanese spider species recorded as &quot;<em>Pasilobus bufoninus</em>&quot; (Araneae: Araneidae), with a description of the male considering the sequence of mtDNA.</span></dd>
+<dd><span class="journal">Acta Arachnologica</span> <span class="vol">55(1):45&ndash;49</span></dd>
+<dt><a href="../lib/people_lib_pub/2006_Tsai_ZI__Huang_PS__Tso_IM.pdf"><span class="author">Tsai, Zon-Ing; Huang, Pao-Shen; Tso, I-Min</span> (<span class="year">2006</span>)</a></dt>
+<dd><span class="title">Habitat management by aboriginals promotes high spider diversity on an Asian tropical island.</span></dd>
+<dd><span class="journal">Ecography</span> <span class="vol">29:84&ndash;94</span></dd>
+<dt><span class="author">Tso, I-Min; Liao, Chen-Pan; Huang, Ren-Pan; Yang, En-Cheng</span> (<span class="year">2006</span>)</dt>
+<dd><span class="title">Function of being colorful in web spiders: attracting prey or camouflaging oneself?</span></dd>
+<dd><span class="journal">Behavioral Ecology</span> <span class="vol">17:606&ndash;613</span></dd>
+<dt><span class="author">Zhang, Jun-Xia; Zhu, Ming-Sheng; Tso, I-Min</span> (<span class="year">2006</span>)</dt>
+<dd><span class="title">Four new crab spiders from Taiwan (Araneae, Thomisidae).</span></dd>
+<dd><span class="journal">Journal of Arachnology</span> <span class="vol">34:77&ndash;86</span></dd>
+</dl>
+<h3 id="tocid_23">於 2005 發表</h3>
+<dl class="publications_list">
+<dt><a href="../lib/people_lib_pub/2005_Chou_IC__Wang_PH__Shen_PS__Tso_IM.pdf"><span class="author">Chou, I-Chia; Wang, Pi-Han; Shen, Pao-; Tso, I-Min</span> (<span class="year">2005</span>)</a></dt>
+<dd><span class="title">A test of prey-attracting and predator defence functions of prey carcass decorations built by <em>Cyclosa</em> spiders.</span></dd>
+<dd><span class="journal">Animal Behaviour</span> <span class="vol">69:1055&ndash;1061</span></dd>
+<dt><span class="author">卓逸民、曾伶、莊智元、鄭任鈞</span> (<span class="year">2005</span>)</dt>
+<dd><span class="title">陽明山國家公園不同類型棲地蜘蛛多樣性之比較</span></dd>
+<dd><span class="journal">國家公園學報</span> <span class="vol">15:1&ndash;20</span></dd>
+<dt><a href="../lib/people_lib_pub/2005_Tso_IM__Wu_HC__Hwang_IR.pdf"><span class="author">Tso, I-Min; Wu, Hsuan-Chen; Hwang, In-Ru</span> (<span class="year">2005</span>)</a></dt>
+<dd><span class="title">Giant wood spider <em>Nephila pilipes</em> alters silk protein in response to prey variation.</span></dd>
+<dd><span class="journal">Journal of Experimental Biology</span> <span class="vol">208:1053&ndash;1061</span></dd>
+<dt><span class="author">Tso, I-Min; Zhu, Ming-Sheng; Zhang, Jun-Xia</span> (<span class="year">2005</span>)</dt>
+<dd><span class="title">A new species of the genus Dipoena from Taiwan (Araneae: <em>Theridiidae</em>).</span></dd>
+<dd><span class="journal">Acta Arachnologica</span> <span class="vol">54:21&ndash;22</span></dd>
+<dt><span class="author">Tso, I-Min; Zhu, Ming-Sheng; Zhang, Jun-Xia; Zhang, Feng</span> (<span class="year">2005</span>)</dt>
+<dd><span class="title">Two new and one newly recorded species of <em>Corinnidae</em> and <em>Liocranidae</em> from Taiwan (Arachnida: Araneae).</span></dd>
+<dd><span class="journal">Acta Arachnologica</span> <span class="vol">54:45&ndash;49</span></dd>
+</dl>
+<h3 id="tocid_24">於 2004 發表</h3>
+<dl class="publications_list">
+<dt><a href="../lib/people_lib_pub/2004_Chang_YH__Tso_IM.pdf"><span class="author">Chang, Yung-Hau; Tso, I-Min</span> (<span class="year">2004</span>)</a></dt>
+<dd><span class="title">Six newly recorded spiders of the genera <em>Araneus</em>, <em>Larinia</em>, <em>Eriophora</em>, <em>Thanatus</em>, <em>Portia</em> and <em>Dolichognatha</em> (Araneae: araneidae, philodromidae, salticidae and tetragnathidae) from Taiwan.</span></dd>
+<dd><span class="journal">Acta Arachnologica</span> <span class="vol">53:27&ndash;33</span></dd>
+<dt><a href="../lib/people_lib_pub/2004_Chen_KC__Tso_IM.pdf"><span class="author">Chen, Kuan-Chou; Tso, I-Min</span> (<span class="year">2004</span>)</a></dt>
+<dd><span class="title">Spider diversity on Orchid Island, Taiwan: A comparison between habitats receiving different degrees of human disturbance.</span></dd>
+<dd><span class="journal">Zoological Studies</span> <span class="vol">43:598&ndash;611</span></dd>
+<dt><span class="author">Sheu, Hwo-Shuenn; Phyu, Khin Win; Jean, Yuch-Cheng; Chiang, Yung-Ping; Tso, I-Min; Wu, Hsuan-Chen; Yang, Jen-Chang; Ferng, Shyue-Lih</span> (<span class="year">2004</span>)</dt>
+<dd><span class="title">Lattice deformation and thermal stability of crystals in spider silk.</span></dd>
+<dd><span class="journal">International Journal of Biological Macromolecules</span> <span class="vol">34:325&ndash;331</span></dd>
+<dt><a href="../lib/people_lib_pub/2004_Lee_JW__Jiang_L__Su_YC__Tso_IM.pdf"><span class="author">Lee, Jun-Wei; Jiang, Ling; Su, Yong-Chao; Tso, I-Min</span> (<span class="year">2004</span>)</a></dt>
+<dd><span class="title">Is Central Mountain Range a geographic barrier to the giant wood spider <em>Nephila pilipes</em> (Araneae: Tetragnathidae) in Taiwan? A population genetic approach.</span></dd>
+<dd><span class="journal">Zoological Studies</span> <span class="vol">43:112&ndash;122</span></dd>
+<dt><a href="../lib/people_lib_pub/2004_Tai_PL__Hwang_GY__Tso_IM.pdf"><span class="author">Tai, Pei-Ling; Hwang, Guang-Yuh; Tso, I-Min</span> (<span class="year">2004</span>)</a></dt>
+<dd><span class="title">Inter-specific sequence conservation and intra-individual sequence variation in a spider silk gene.</span></dd>
+<dd><span class="journal">International Journal of Biological Macromolecules</span> <span class="vol">34:295&ndash;301</span></dd>
+<dt><span class="author">Tso, I-Min</span> (<span class="year">2004</span>)</dt>
+<dd><span class="title">The effect of food and silk reserve manipulation on decoration-building of <em>Argiope aetheroides</em>.</span></dd>
+<dd><span class="journal">Behaviour</span> <span class="vol">141:603&ndash;616</span></dd>
+<dt><span class="author">Tso, I-Min; Chen, Jun</span> (<span class="year">2004</span>)</dt>
+<dd><span class="title">Descriptions of three new and six new record wolf spider species from Taiwan (Arachnida: Araneae: Lycosidae).</span></dd>
+<dd><span class="journal">Raffles Bulletin of Zoology</span> <span class="vol">52:399&ndash;411</span></dd>
+<dt><a href="../lib/people_lib_pub/2004_Tso_IM__Lin_CW__Yang_EC.pdf"><span class="author">Tso, I-Min; Lin, Chih-Wei; Yang, En-Cheng</span> (<span class="year">2004</span>)</a></dt>
+<dd><span class="title">Colourful orb-weaving spiders, <em>Nephila pilipes</em>, through a bee's eyes.</span></dd>
+<dd><span class="journal">Journal of Experimental Biology</span> <span class="vol">207:2631&ndash;2637</span></dd>
+</dl>
+<h3 id="tocid_25">於 2003 發表</h3>
+<dl class="publications_list">
+<dt><a href="../lib/people_lib_pub/2003_Hsieh_YL__Lin_YS__Tso_IM.pdf"><span class="author">Hsieh, Yu-Lung; Lin, Yao-Sung; Tso, I-Min</span> (<span class="year">2003</span>)</a></dt>
+<dd><span class="title">Ground spider diversity in the Kenting uplifted coral reef forest, Taiwan: A comparison between habitats receiving various disturbances.</span></dd>
+<dd><span class="journal">Biodiversity and Conservation</span> <span class="vol">12:2173&ndash;2194</span></dd>
+<dt><span class="author">Tso, I-Min; Haupt, Joachim; Zhu, Ming-Sheng</span> (<span class="year">2003</span>)</dt>
+<dd><span class="title">The trapdoor spider family Ctenizidae (Arachnida: Araneae) from Taiwan.</span></dd>
+<dd><span class="journal">Raffles Bulletin of Zoology</span> <span class="vol">51:25&ndash;33</span></dd>
+</dl>
+<h3 id="tocid_26">於 2002 發表</h3>
+<dl class="publications_list">
+<dt><span class="author">Peng, Xian-Jin; Tso, I-Min; Li, Shu-Qiang</span> (<span class="year">2002</span>)</dt>
+<dd><span class="title">Five new and four newly recorded species of jumping spiders from Taiwan (Araneae: Salticidae).</span></dd>
+<dd><span class="journal">Zoological Studies</span> <span class="vol">41:1&ndash;12</span></dd>
+<dt><span class="author">Zhu, Ming-Sheng; Tso, I-Min</span> (<span class="year">2002</span>)</dt>
+<dd><span class="title">Four new species of the genus <em>Leptoneta</em> (Araneae, Leptonetidae) from Taiwan.</span></dd>
+<dd><span class="journal">Journal of Arachnology</span> <span class="vol">30:563&ndash;570</span></dd>
+<dt><span class="author">Tso, I-Min; Tai, Pei-Ling; Ku, Tzu-Hsiu; Kuo, Chien-Hsien; Yang, En-Cheng</span> (<span class="year">2002</span>)</dt>
+<dd><span class="title">Colour-associated foraging success and population genetic structure in a sit-and-wait predator <em>Nephila maculata</em> (Araneae: Tetragnathidae).</span></dd>
+<dd><span class="journal">Animal Behaviour</span> <span class="vol">63:175&ndash;182</span></dd>
+</dl>
+<h3 id="tocid_27">於 2001 發表</h3>
+<dl class="publications_list">
+<dt><span class="author">Wang, Xinping; Tso, I-Min; Wu, Hai-Yin</span> (<span class="year">2001</span>)</dt>
+<dd><span class="title">Three new <em>Coelotes</em> spiders (Araneae: Amaurobiidae) from Taiwan.</span></dd>
+<dd><span class="journal">Zoological Studies</span> <span class="vol">40:127&ndash;133</span></dd>
+</dl>
+<h3 id="tocid_28">於 2000 發表</h3>
+<dl class="publications_list">
+<dt><span class="author">Herberstein, Marie Elisabeth; Tso, I-Min</span> (<span class="year">2000</span>)</dt>
+<dd><span class="title">Evaluation of formulae to estimate the capture area and mesh height of orb webs (Araneoidea, Araneae).</span></dd>
+<dd><span class="journal">Journal of Arachnology</span> <span class="vol">28:180&ndash;184</span></dd>
+<dt><span class="author">Tso, I-Min; Severinghaus, Lucia Liu</span> (<span class="year">2000</span>)</dt>
+<dd><span class="title"><em>Argyrodes fissifrons</em> inhabiting webs of <em>Cyrtophora</em> hosts: Prey size distribution and population characteristics.</span></dd>
+<dd><span class="journal">Zoological Studies</span> <span class="vol">39:236&ndash;242</span></dd>
+<dt><span class="author">Tso, I-Min; Tanikawa, Akio</span> (<span class="year">2000</span>)</dt>
+<dd><span class="title">New records of five orb-web spiders of the genera <em>Leucauge</em>, <em>Mesida</em>, and <em>Eriovixia</em> (Araneae: Tetragnathidae and Araneidae) from Taiwan.</span></dd>
+<dd><span class="journal">Acta Arachnologica</span> <span class="vol">49:125&ndash;131</span></dd>
+<dt><span class="author">Tso, I-Min; Yoshida, Hajime</span> (<span class="year">2000</span>)</dt>
+<dd><span class="title">A new species of the genus <em>Nesticella</em> (Araneae: Nesticidae) from Taiwan.</span></dd>
+<dd><span class="journal">Acta Arachnologica</span> <span class="vol">49:13&ndash;16</span></dd>
+<dt><span class="author">Yoshida, Hajime; Tso, I-Min; Severinghaus, Lucia Liu</span> (<span class="year">2000</span>)</dt>
+<dd><span class="title">The spider family Theridiidae (Arachnida: Araneae) from Orchid Island, Taiwan: Descriptions of six new and one newly recorded species.</span></dd>
+<dd><span class="journal">Zoological Studies</span> <span class="vol">39:123&ndash;132</span></dd>
+</dl>
+<h3 id="tocid_29">於 1999 發表</h3>
+<dl class="publications_list">
+<dt><span class="author">Tso, I-Min</span> (<span class="year">1999</span>)</dt>
+<dd><span class="title">Behavioral Response of <em>Argiope trifasciata</em> to recent foraging gain: A manipulative study.</span></dd>
+<dd><span class="journal">American Midland Naturalist</span> <span class="vol">141:238&ndash;246</span></dd>
+</dl>
+<h3 id="tocid_30">於 1998 發表</h3>
+<dl class="publications_list">
+<dt><span class="author">Tso, I-Min</span> (<span class="year">1998</span>)</dt>
+<dd><span class="title">Isolated spider web stabilimentum attracts insects.</span></dd>
+<dd><span class="journal">Behaviour</span> <span class="vol">135:311&ndash;319</span></dd>
+<dt><span class="author">Tso, I-Min</span> (<span class="year">1998</span>)</dt>
+<dd><span class="title">Stabilimentum-decorated webs spun by <em>Cyclosa conica</em> (Araneae, Araneidae) trapped more insects than undecorated webs.</span></dd>
+<dd><span class="journal">Journal of Arachnology</span> <span class="vol">26:101&ndash;105</span></dd>
+<dt><span class="author">Tso, I-Min; Severinghaus, Lucia Liu</span> (<span class="year">1998</span>)</dt>
+<dd><span class="title">Ingested biomass of prey as a more accurate estimator of foraging intake by spider predators.</span></dd>
+<dd><span class="journal">Journal of Arachnology</span> <span class="vol">26:405&ndash;407</span></dd>
+<dt><span class="author">Tso, I-Min; Severinghaus, Lucia Liu</span> (<span class="year">1998</span>)</dt>
+<dd><span class="title">Silk stealing by Argyrodes lanyuensis (Araneae: Theridiidae): a unique form of kleptoparasitism.</span></dd>
+<dd><span class="journal">Animal Behaviour</span> <span class="vol">56:219&ndash;225</span></dd>
+<dt><span class="author">Yoshida, Hajime; Tso, I-Min; Severinghaus, Lucia Liu</span> (<span class="year">1998</span>)</dt>
+<dd><span class="title">Descriptions of a new species of the genus Argyrodes (Araneae: Theridiidae) from Orchid Island, Taiwan, with notes on its ecology and behaviour.</span></dd>
+<dd><span class="journal">Acta Arachnologica</span> <span class="vol">47:1&ndash;5</span></dd>
+</dl>
+<h3 id="tocid_31">於 1996 發表</h3>
+<dl class="publications_list">
+<dt><span class="author">Tso, I-Min</span> (<span class="year">1996</span>)</dt>
+<dd><span class="title">Stabilimenta of the garden spider Argiope trifasciata: a possible prey attractant.</span></dd>
+<dd><span class="journal">Animal Behaviour</span> <span class="vol">52: 183&ndash;191</span></dd>
+</dl>
+
+<p id="datetime">更新：Jan-27-2010 04:21:06 (Taiwan, GMT+08:00).</p>
+
+</div><!-- end of content -->
+<div id="footer">
+<h2>
+頁尾
+</h2>
+<p>電話：04-2359-0121 轉 32415，或 04-2350-1656。</p><p>地址：（40704）台中市西屯區中港路 3 段 181 號東海大學生命科學系 LS134 室。</p><p>&copy;「東海大學行為生態實驗室」與「廖鎮磐」，西元 2007 年。保留一切權利。</p>
+
+</div><!-- end of footer -->
+</div></div></div><!-- end of page -->
+</body>
+</html>
